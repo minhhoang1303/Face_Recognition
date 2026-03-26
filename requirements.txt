@@ -1,0 +1,9 @@
+# Face Recognition Dlib - Requirements
+# CÀI ĐẶT BẰNG CONDA (KHÔNG DÙNG FILE NÀY)
+
+# Dùng conda:
+# conda install -c conda-forge dlib -y
+# conda install -c conda-forge opencv -y
+
+# pip only (có thể lỗi):
+# pip install dlib opencv-python pillow
